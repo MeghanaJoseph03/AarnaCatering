@@ -2045,7 +2045,8 @@ p { margin: 0 0 1rem; }
   .why-grid { grid-template-columns: repeat(2, 1fr); }
   .process-grid { grid-template-columns: repeat(2, 1fr); }
   .reviews-grid { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .contact-grid > * { min-width: 0; }
 
   .footer-top { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
 }
@@ -2060,8 +2061,9 @@ p { margin: 0 0 1rem; }
   .brand-sub { font-size: 0.54rem; letter-spacing: 0.2em; }
 
   .hero { padding-top: 2.4rem; }
+  .hero-copy { min-width: 0; }
   .hero-badge { font-size: 0.62rem; letter-spacing: 0.16em; }
-  .hero h1 { font-size: clamp(2.65rem, 11vw, 3.6rem); }
+  .hero h1 { font-size: clamp(2.2rem, 9.2vw, 3.2rem); overflow-wrap: break-word; }
   .hero-ctas .btn-wrap { width: 100%; }
   .hero-ctas .btn { width: 100%; }
   .hero-trust { gap: 1rem 1.3rem; text-align: left; }
